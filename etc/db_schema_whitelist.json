@@ -1,0 +1,18 @@
+{
+    "quote": {
+        "column": {
+            "checkout_comments": true,
+            "checkout_document": true,
+            "checkout_pickup_point_id": true,
+            "checkout_pickup_point_name": true
+        }
+    },
+    "sales_order": {
+        "column": {
+            "checkout_comments": true,
+            "checkout_document": true,
+            "checkout_pickup_point_id": true,
+            "checkout_pickup_point_name": true
+        }
+    }
+}

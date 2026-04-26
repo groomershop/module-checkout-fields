@@ -1,0 +1,45 @@
+<div class="groomershop-checkout-fields">
+
+    <!-- Comments -->
+    <div class="field groomershop-field-comments">
+        <label class="label" for="checkout-comments">
+            <span data-bind="i18n: 'Comments'"></span>
+        </label>
+        <div class="control">
+            <textarea id="checkout-comments"
+                      class="input-text"
+                      name="checkout_comments"
+                      rows="4"
+                      data-bind="value: checkoutFieldsData.comments,
+                                 attr: {placeholder: $t('Comments')}"></textarea>
+        </div>
+    </div>
+
+    <!-- Document Type -->
+    <div class="field groomershop-field-document">
+        <label class="label" for="checkout-document">
+            <span data-bind="i18n: 'Document'"></span>
+        </label>
+        <div class="control">
+            <select id="checkout-document"
+                    class="select"
+                    name="checkout_document"
+                    data-bind="value: checkoutFieldsData.document,
+                               options: getDocumentOptions(),
+                               optionsValue: 'value',
+                               optionsText: 'label'">
+            </select>
+        </div>
+    </div>
+
+    <!-- Pickup Point ID (hidden) -->
+    <input type="hidden"
+           name="checkout_pickup_point_id"
+           data-bind="value: checkoutFieldsData.pickupPointId"/>
+
+    <!-- Pickup Point Name (hidden) -->
+    <input type="hidden"
+           name="checkout_pickup_point_name"
+           data-bind="value: checkoutFieldsData.pickupPointName"/>
+
+</div>
